@@ -17,8 +17,11 @@ void recursiveCrash(
 
     // ERROR 11
     // Infinite recursion
+    if(n <= 0){
+        return;
+    }
 
-    recursiveCrash(n + 1);
+    recursiveCrash(n - 1);
 }
 
 void queueUnderflow() {
